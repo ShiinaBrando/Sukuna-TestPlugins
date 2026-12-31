@@ -28,7 +28,7 @@
     "pluginUrl": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/test-builds/AnimeciX.cs3",
     "repoUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
     "repositoryUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
-    "version": 116,
+    "version": 117,
     "description": "AnimeciX anime kaynağı",
     "authors": [
       "ShiinaBrando"
@@ -39,7 +39,7 @@
     ],
     "status": 1,
     "apiVersion": 1,
-    "fileSize": 181988,
-    "fileHash": "sha256-da14622c15ba7c8c19f3edb96cb76204c5aa7642b839c513c3c192411b807ba2"
+    "fileSize": 181747,
+    "fileHash": "sha256-4b6ed89f8bf8c23035b8ae35d71f289850b827b592819fd4b0f36162480ecc2a"
   }
 ]
