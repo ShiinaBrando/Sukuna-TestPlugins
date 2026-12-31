@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Sukuna AniArşiv",
+    "internalName": "AniArsiv",
+    "url": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/test-builds/AniArsiv.cs3",
+    "version": 1,
+    "description": "Sukuna Stream AniArşiv anime kaynağı",
+    "authors": ["CloudStreamTR"],
+    "language": "tr",
+    "tvTypes": ["Anime", "AnimeMovie"]
+  }
+]
