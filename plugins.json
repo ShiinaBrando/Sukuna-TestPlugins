@@ -17,6 +17,8 @@
     "repoUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
     "repositoryUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
     "fileHash": "sha256-2d494476605c4c7fc5eee710aac01b74c8de1e517e34e0995c528e693d055f07",
-    "fileSize": 171652
+    "fileSize": 171652,
+    "status": 1,
+    "apiVersion": 1
   }
 ]
