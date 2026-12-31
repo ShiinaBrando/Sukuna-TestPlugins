@@ -20,5 +20,26 @@
     "fileSize": 175569,
     "status": 1,
     "apiVersion": 1
+  },
+  {
+    "name": "Sukuna AnimeciX",
+    "internalName": "AnimeciX",
+    "url": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/test-builds/AnimeciX.cs3",
+    "pluginUrl": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/test-builds/AnimeciX.cs3",
+    "repoUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
+    "repositoryUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
+    "version": 115,
+    "description": "AnimeciX anime kaynağı",
+    "authors": [
+      "ShiinaBrando"
+    ],
+    "language": "tr",
+    "tvTypes": [
+      "Anime"
+    ],
+    "status": 1,
+    "apiVersion": 1,
+    "fileSize": 181541,
+    "fileHash": "sha256-7f7dad346f4302f4bf02fb2f9e4d3d4190ee4d577338a6ac023270fc3bafa0c9"
   }
 ]
