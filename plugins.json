@@ -5,8 +5,18 @@
     "url": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/test-builds/AniArsiv.cs3",
     "version": 1,
     "description": "Sukuna Stream AniArşiv anime kaynağı",
-    "authors": ["CloudStreamTR"],
+    "authors": [
+      "CloudStreamTR"
+    ],
     "language": "tr",
-    "tvTypes": ["Anime", "AnimeMovie"]
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "pluginUrl": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/test-builds/AniArsiv.cs3",
+    "repoUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
+    "repositoryUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
+    "fileHash": "sha256-2d494476605c4c7fc5eee710aac01b74c8de1e517e34e0995c528e693d055f07",
+    "fileSize": 171652
   }
 ]
