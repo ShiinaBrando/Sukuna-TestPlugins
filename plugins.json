@@ -3,7 +3,7 @@
     "name": "Sukuna AniArşiv",
     "internalName": "AniArsiv",
     "url": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/test-builds/AniArsiv.cs3",
-    "version": 2,
+    "version": 3,
     "description": "Sukuna Stream AniArşiv anime kaynağı",
     "authors": [
       "CloudStreamTR"
@@ -16,8 +16,8 @@
     "pluginUrl": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/test-builds/AniArsiv.cs3",
     "repoUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
     "repositoryUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
-    "fileHash": "sha256-7905b77d28c00d03a613e4e7b8057e12475662a1c1bdb06dbaa25d5d98b604fd",
-    "fileSize": 175276,
+    "fileHash": "sha256-db005903bef6a0164f2362facc9fbd522fde9cc5e79dc44ee56b33a7dff1086d",
+    "fileSize": 175569,
     "status": 1,
     "apiVersion": 1
   }
