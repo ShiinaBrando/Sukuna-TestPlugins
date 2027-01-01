@@ -1,0 +1,26 @@
+[
+  {
+    "name": "HDFilmCehennemi Test",
+    "internalName": "HDFilmCehennemi",
+    "url": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/hdfilmcehennemi-test/HDFilmCehennemi.cs3",
+    "pluginUrl": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/hdfilmcehennemi-test/HDFilmCehennemi.cs3",
+    "repoUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
+    "repositoryUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
+    "version": 116,
+    "description": "Doğrulanmamış test derlemesi; canlı erişim ve oynatma doğrulanmadı (BLOCKED_WITH_EVIDENCE).",
+    "authors": [
+      "CloudStreamTR",
+      "keyiflerolsun"
+    ],
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "status": 1,
+    "apiVersion": 1,
+    "fileSize": 173794,
+    "fileHash": "sha256-2061f33505df676321f0064b126e57ea7e74497dea101e54fd1ac935e6f3737e",
+    "license": "GPL-3.0-or-later"
+  }
+]

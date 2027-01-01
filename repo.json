@@ -1,0 +1,8 @@
+{
+  "name": "Sukuna HDFilmCehennemi Test",
+  "description": "Doğrulanmamış kişisel test derlemesi; canlı oynatma doğrulanmadı.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/hdfilmcehennemi-test/plugins.json"
+  ]
+}
