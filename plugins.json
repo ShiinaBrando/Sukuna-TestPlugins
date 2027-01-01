@@ -41,5 +41,26 @@
     "apiVersion": 1,
     "fileSize": 181747,
     "fileHash": "sha256-4b6ed89f8bf8c23035b8ae35d71f289850b827b592819fd4b0f36162480ecc2a"
-  }
+  },
+{
+  "name": "FullHDFilmizlesene",
+  "internalName": "FullHDFilmizlesene",
+  "url": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/test-builds/FullHDFilmizlesene.cs3",
+  "pluginUrl": "https://raw.githubusercontent.com/ShiinaBrando/Sukuna-TestPlugins/test-builds/FullHDFilmizlesene.cs3",
+  "repoUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
+  "repositoryUrl": "https://github.com/ShiinaBrando/Sukuna-TestPlugins",
+  "version": 25,
+  "description": "FullHDFilmizlesene - Güncel Full HD yerli ve yabancı filmler (orijinal sağlayıcı: CloudStreamTR) — canlı test doğrulanmadı",
+  "authors": [
+    "ShiinaBrando"
+  ],
+  "language": "tr",
+  "tvTypes": [
+    "Movie"
+  ],
+  "status": 1,
+  "apiVersion": 1,
+  "fileSize": 172581,
+  "fileHash": "sha256-1637d4c60088b3f32b583a6e016dc7035acf29c71c8adc6e78c6fdce89c27635"
+}
 ]
